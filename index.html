@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Universitario UPDS</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Principal -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-top">
+                <div class="university-brand">
+                    <div class="logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <div class="logo-text">
+                            <h1>UPDS</h1>
+                            <p>Universidad Privada Domingo Savio</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="student-info">
+                    <div class="student-avatar">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="student-details">
+                        <p class="welcome">Bienvenido</p>
+                        <h2 class="student-name">Maycol R. Quispe C.</h2>
+                        <p class="student-code">Código: UPDS-2023-00125</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navegación Principal -->
+        <nav class="main-nav">
+            <div class="container">
+                <ul class="nav-menu">
+                    <li><a href="#inicio" class="nav-link active"><i class="fas fa-home"></i> Inicio</a></li>
+                    <li><a href="#carreras" class="nav-link"><i class="fas fa-book-open"></i> Carreras</a></li>
+                    <li><a href="#noticias" class="nav-link"><i class="fas fa-newspaper"></i> Noticias</a></li>
+                    <li><a href="#calendario" class="nav-link"><i class="fas fa-calendar-alt"></i> Calendario</a></li>
+                    <li><a href="#contacto" class="nav-link"><i class="fas fa-envelope"></i> Contacto</a></li>
+                    <li class="nav-profile"><a href="#perfil" class="nav-link"><i class="fas fa-user-circle"></i> Mi Perfil</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Sección Hero -->
+    <section class="hero-section" id="inicio">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-badge">
+                        <span>Excelencia Académica</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Transformando 
+                        <span class="highlight">Futuros</span><br>
+                        con Educación de Calidad
+                    </h1>
+                    <p class="hero-description">
+                        Descubre las carreras que te prepararán para los retos del mañana en nuestra universidad. 
+                        Formación integral con valores y tecnología de vanguardia.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#carreras" class="btn btn-primary">
+                            <i class="fas fa-graduation-cap"></i>
+                            Ver Carreras
+                        </a>
+                        <a href="#admision" class="btn btn-secondary">
+                            <i class="fas fa-file-alt"></i>
+                            Postular Ahora
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=800&h=600&fit=crop&auto=format" 
+                        alt="Estudiantes UPDS"
+                        loading="lazy"
+                        onerror="handleImageError(this)">
+                </div>
+            </div>
+
+            <!-- Estadísticas -->
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-number">5000,00+</span>
+                        <span class="stat-label">Estudiantes</span>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-number">300+</span>
+                        <span class="stat-label">Docentes</span>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-number">25+</span>
+                        <span class="stat-label">Carreras</span>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Empleabilidad</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Carreras -->
+    <section class="careers-section" id="carreras">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nuestras <span class="highlight">Carreras</span></h2>
+                <p class="section-subtitle">Selecciona entre nuestra amplia oferta académica</p>
+            </div>
+
+            <!-- Filtros -->
+            <div class="filters-container">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Todas</button>
+                    <button class="filter-btn" data-filter="ingenieria">Ingenierías</button>
+                    <button class="filter-btn" data-filter="salud">Salud</button>
+                    <button class="filter-btn" data-filter="administracion">Administración</button>
+                    <button class="filter-btn" data-filter="tecnologia">Tecnología</button>
+                    <button class="filter-btn" data-filter="humanidades">Humanidades</button>
+                </div>
+                <div class="sort-container">
+                    <select class="sort-select" id="sortSelect">
+                        <option value="popular">Más populares</option>
+                        <option value="nombre">Nombre A-Z</option>
+                        <option value="duracion">Duración</option>
+                        <option value="demanda">Demanda</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Grid de Carreras -->
+            <div class="careers-grid" id="careersGrid">
+                <!-- Las carreras se cargarán aquí -->
+            </div>
+
+            <!-- Botón Ver Más -->
+            <div class="load-more">
+                <button class="btn btn-outline" id="loadMoreBtn">
+                    <i class="fas fa-plus"></i>
+                    Ver más carreras
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Noticias -->
+    <section class="news-section" id="noticias">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Últimas <span class="highlight">Noticias</span></h2>
+                <p class="section-subtitle">Mantente informado sobre la universidad</p>
+            </div>
+
+            <div class="news-grid">
+                <article class="news-card">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=600&h=400&fit=crop&auto=format" 
+                            alt="Campus universitario"
+                            loading="lazy"
+                            onerror="handleImageError(this)">
+                        <div class="news-date">
+                            <span class="day">15</span>
+                            <span class="month">MAR</span>
+                        </div>
+                    </div>
+                    <div class="news-content">
+                        <span class="news-category">Evento</span>
+                        <h3>Inauguración Nuevo Campus</h3>
+                        <p>Modernas instalaciones con laboratorios de última generación para investigación.</p>
+                        <a href="#" class="news-link">Leer más <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="news-card">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=600&h=400&fit=crop&auto=format" 
+                            alt="Aula de clases"
+                            loading="lazy"
+                            onerror="handleImageError(this)">
+                        <div class="news-date">
+                            <span class="day">22</span>
+                            <span class="month">MAR</span>
+                        </div>
+                    </div>
+                    <div class="news-content">
+                        <span class="news-category">Admisión</span>
+                        <h3>Inscripciones Abiertas 2024</h3>
+                        <p>Proceso de admisión para el primer semestre 2024. Postula hasta el 30 de abril.</p>
+                        <a href="#" class="news-link">Leer más <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="news-card">
+                    <div class="news-content">
+                        <span class="news-category">Logro</span>
+                        <h3>Estudiantes Ganadores</h3>
+                        <p>Nuestros estudiantes destacaron en competencias nacionales de ciencia y tecnología.</p>
+                        <div class="news-meta">
+                            <span><i class="far fa-clock"></i> Hace 1 semana</span>
+                            <a href="#" class="news-link">Leer más</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Calendario -->
+    <section class="calendar-section" id="calendario">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Calendario <span class="highlight">Académico</span></h2>
+                <p class="section-subtitle">Fechas importantes del semestre en curso</p>
+            </div>
+
+            <div class="calendar-container">
+                <div class="calendar-widget">
+                    <div class="calendar-header">
+                        <button class="calendar-nav prev-month">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <h3 id="currentMonth">Marzo 2024</h3>
+                        <button class="calendar-nav next-month">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="calendar-grid">
+                        <div class="calendar-weekdays">
+                            <div class="weekday">Lun</div>
+                            <div class="weekday">Mar</div>
+                            <div class="weekday">Mié</div>
+                            <div class="weekday">Jue</div>
+                            <div class="weekday">Vie</div>
+                            <div class="weekday">Sáb</div>
+                            <div class="weekday">Dom</div>
+                        </div>
+                        <div class="calendar-days" id="calendarDays">
+                            <!-- Días se generan dinámicamente -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="calendar-events">
+                    <h3><i class="fas fa-calendar-check"></i> Próximos Eventos</h3>
+                    <div class="events-list">
+                        <div class="event-item">
+                            <div class="event-date">
+                                <span class="event-day">18</span>
+                                <span class="event-month">MAR</span>
+                            </div>
+                            <div class="event-details">
+                                <h4>Inicio de Clases</h4>
+                                <p>Inicio oficial del semestre académico 2024-1</p>
+                                <span class="event-time"><i class="far fa-clock"></i> 8:00 AM</span>
+                            </div>
+                        </div>
+                        
+                        <div class="event-item">
+                            <div class="event-date">
+                                <span class="event-day">25</span>
+                                <span class="event-month">MAR</span>
+                            </div>
+                            <div class="event-details">
+                                <h4>Reunión de Bienvenida</h4>
+                                <p>Bienvenida institucional para estudiantes nuevos</p>
+                                <span class="event-time"><i class="far fa-clock"></i> 10:00 AM</span>
+                            </div>
+                        </div>
+                        
+                        <div class="event-item">
+                            <div class="event-date">
+                                <span class="event-day">30</span>
+                                <span class="event-month">MAR</span>
+                            </div>
+                            <div class="event-details">
+                                <h4>Fecha Límite de Pago</h4>
+                                <p>Primer desembolso del semestre</p>
+                                <span class="event-time"><i class="far fa-clock"></i> Todo el día</span>
+                            </div>
+                        </div>
+
+                        <div class="event-item">
+                            <div class="event-date">
+                                <span class="event-day">05</span>
+                                <span class="event-month">ABR</span>
+                            </div>
+                            <div class="event-details">
+                                <h4>Feria de Empleo</h4>
+                                <p>Oportunidades laborales para egresados</p>
+                                <span class="event-time"><i class="far fa-clock"></i> 9:00 AM - 5:00 PM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section class="contact-section" id="contacto">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contácta<span class="highlight">nos</span></h2>
+                <p class="section-subtitle">¿Tienes preguntas? Estamos aquí para ayudarte</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Dirección</h4>
+                            <p>Av. Principal #1234, Zona Central</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p>+591 4 123 4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@upds.edu.bo</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Horario</h4>
+                            <p>Lun-Vie: 8:00 - 18:00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Nombre Completo" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Teléfono" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="" disabled selected>Carrera de interés</option>
+                                <option value="sistemas">Ingeniería de Sistemas</option>
+                                <option value="medicina">Medicina</option>
+                                <option value="administracion">Administración</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Mensaje" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                            Enviar Mensaje
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <div>
+                            <h3>UPDS</h3>
+                            <p>Universidad Privada Domingo Savio</p>
+                        </div>
+                    </div>
+                    <p class="footer-description">
+                        Formando profesionales íntegros con excelencia académica y valores humanos.
+                    </p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Campus</h4>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-map-marker-alt"></i> Campus Central</a></li>
+                        <li><a href="#"><i class="fas fa-map-marker-alt"></i> Campus Norte</a></li>
+                        <li><a href="#"><i class="fas fa-map-marker-alt"></i> Campus Sur</a></li>
+                        <li><a href="#"><i class="fas fa-globe"></i> Campus Virtual</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Enlaces</h4>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-graduation-cap"></i> Admisión</a></li>
+                        <li><a href="#"><i class="fas fa-book"></i> Biblioteca</a></li>
+                        <li><a href="#"><i class="fas fa-briefcase"></i> Bolsa de Trabajo</a></li>
+                        <li><a href="#"><i class="fas fa-question-circle"></i> FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Recursos</h4>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-file-alt"></i> Reglamentos</a></li>
+                        <li><a href="#"><i class="fas fa-calendar-alt"></i> Calendario</a></li>
+                        <li><a href="#"><i class="fas fa-download"></i> Formatos</a></li>
+                        <li><a href="#"><i class="fas fa-shield-alt"></i> Privacidad</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Universidad Privada Domingo Savio - UPDS. Todos los derechos reservados.</p>
+                <p>Desarrollado por el Departamento de Tecnología UPDS</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal de Carrera -->
+    <div class="modal" id="careerModal">
+        <div class="modal-content">
+            <button class="modal-close"><i class="fas fa-times"></i></button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast">
+        <div class="toast-content">
+            <i class="fas fa-check-circle"></i>
+            <span id="toastMessage">Operación exitosa</span>
+        </div>
+    </div>
+
+    <!-- Botón Scroll Top -->
+    <button class="scroll-top" id="scrollTopBtn">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
